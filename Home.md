@@ -4,4 +4,4 @@
 Bienvenido a la wiki de los avenger
 
 ### instalacion
-[instalacion](instalacion)
+[instalación](instalación)
